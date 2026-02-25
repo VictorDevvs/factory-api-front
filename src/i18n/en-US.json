@@ -1,0 +1,55 @@
+{
+  "nav": {
+    "rawMaterials": "Raw Materials",
+    "products": "Products",
+    "production": "Optimization"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "code": "Code",
+    "name": "Name",
+    "actions": "Actions",
+    "loading": "Loading...",
+    "noData": "No records found.",
+    "confirmDelete": "Are you sure you want to delete?",
+    "success": "Operation completed successfully!",
+    "error": "An error occurred. Please try again."
+  },
+  "rawMaterial": {
+    "title": "Raw Materials",
+    "newTitle": "New Raw Material",
+    "editTitle": "Edit Raw Material",
+    "stockQuantity": "Stock Quantity",
+    "unit": "Unit",
+    "unitPlaceholder": "e.g.: g, kg, units"
+  },
+  "product": {
+    "title": "Products",
+    "newTitle": "New Product",
+    "editTitle": "Edit Product",
+    "saleValue": "Sale Value ($)",
+    "composition": "Composition (Recipe)",
+    "addIngredient": "+ Add Ingredient",
+    "rawMaterial": "Raw Material",
+    "quantity": "Quantity",
+    "noComposition": "Add at least one ingredient."
+  },
+  "production": {
+    "title": "Production Optimization",
+    "subtitle": "Analyze current stock for maximum financial return",
+    "run": "Run Optimization",
+    "running": "Calculating...",
+    "totalValue": "Total Sale Value",
+    "unitValue": "Unit Value",
+    "units": "units",
+    "noSuggestions": "No production possible with current stock.",
+    "tableProduct": "Product",
+    "tableQty": "Qty to Produce",
+    "tableUnit": "Unit Value",
+    "tableTotal": "Total"
+  }
+}

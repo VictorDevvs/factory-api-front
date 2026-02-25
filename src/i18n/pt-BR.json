@@ -1,0 +1,55 @@
+{
+  "nav": {
+    "rawMaterials": "Matérias-Primas",
+    "products": "Produtos",
+    "production": "Otimização"
+  },
+  "common": {
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "delete": "Deletar",
+    "add": "Adicionar",
+    "code": "Código",
+    "name": "Nome",
+    "actions": "Ações",
+    "loading": "Carregando...",
+    "noData": "Nenhum registro encontrado.",
+    "confirmDelete": "Tem certeza que deseja deletar?",
+    "success": "Operação realizada com sucesso!",
+    "error": "Ocorreu um erro. Tente novamente."
+  },
+  "rawMaterial": {
+    "title": "Matérias-Primas",
+    "newTitle": "Nova Matéria-Prima",
+    "editTitle": "Editar Matéria-Prima",
+    "stockQuantity": "Qtd. em Estoque",
+    "unit": "Unidade",
+    "unitPlaceholder": "ex: g, kg, un"
+  },
+  "product": {
+    "title": "Produtos",
+    "newTitle": "Novo Produto",
+    "editTitle": "Editar Produto",
+    "saleValue": "Valor de Venda (R$)",
+    "composition": "Composição (Receita)",
+    "addIngredient": "+ Adicionar Insumo",
+    "rawMaterial": "Matéria-Prima",
+    "quantity": "Quantidade",
+    "noComposition": "Adicione ao menos um insumo."
+  },
+  "production": {
+    "title": "Otimização de Produção",
+    "subtitle": "Análise do estoque atual para máximo retorno financeiro",
+    "run": "Calcular Otimização",
+    "running": "Calculando...",
+    "totalValue": "Valor Total de Venda",
+    "unitValue": "Valor Unitário",
+    "units": "unidades",
+    "noSuggestions": "Não há produção possível com o estoque atual.",
+    "tableProduct": "Produto",
+    "tableQty": "Qtd. Produzir",
+    "tableUnit": "Valor Un.",
+    "tableTotal": "Total"
+  }
+}

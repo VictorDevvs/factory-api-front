@@ -1,24 +1,33 @@
-# factory-api-front
+# FactoryOS — Frontend
 
-## Project setup
-```
+Vue 3 + Vite · Pinia · Vue Router · Vue I18n · Vitest
+
+## Setup
+
+```bash
 npm install
+npm run dev        # http://localhost:5173
+npm run test:unit  # run unit tests
+npm run build      # production build
 ```
 
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
+O frontend espera o backend rodando em `http://localhost:8080`.
+O Vite proxy redireciona `/api/*` automaticamente.
 
-### Compiles and minifies for production
-```
-npm run build
-```
+## Internacionalização
 
-### Lints and fixes files
-```
-npm run lint
-```
+Alterne entre **pt-BR** e **en-US** pelo botão no canto superior direito da navbar.
+Os arquivos de tradução estão em `src/i18n/`.
 
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+## Estrutura
+
+```
+src/
+├── views/          # RawMaterialsView, ProductsView, ProductionView
+├── stores/         # Pinia stores (rawMaterial, product)
+├── services/       # Axios API calls
+├── components/     # AppToast, ConfirmDialog
+├── composables/    # useToast
+├── i18n/           # pt-BR.json, en-US.json
+└── router/         # Vue Router config
+```
