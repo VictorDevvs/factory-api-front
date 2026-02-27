@@ -25,7 +25,10 @@
     "editTitle": "Edit Raw Material",
     "stockQuantity": "Stock Quantity",
     "unit": "Unit",
-    "unitPlaceholder": "e.g.: g, kg, units"
+    "unitPlaceholder": "e.g.: g, kg, units",
+    "importSimple": "Import CSV (Simple)",
+    "importSimpleSuccess": "Import done! {imported} imported, {skipped} skipped.",
+    "importErrors": "Lines with errors:"
   },
   "product": {
     "title": "Products",

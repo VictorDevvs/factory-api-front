@@ -25,7 +25,10 @@
     "editTitle": "Editar Matéria-Prima",
     "stockQuantity": "Qtd. em Estoque",
     "unit": "Unidade",
-    "unitPlaceholder": "ex: g, kg, un"
+    "unitPlaceholder": "ex: g, kg, un",
+    "importSimple": "Importar CSV (Simples)",
+    "importSimpleSuccess": "Importação concluída! {imported} importados, {skipped} ignorados.",
+    "importErrors": "Linhas com erro:"
   },
   "product": {
     "title": "Produtos",

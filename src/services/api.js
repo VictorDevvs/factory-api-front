@@ -11,7 +11,10 @@ export const rawMaterialApi = {
   getById: (id) => api.get(`/raw-materials/${id}`),
   create: (data) => api.post('/raw-materials', data),
   update: (id, data) => api.put(`/raw-materials/${id}`, data),
-  delete: (id) => api.delete(`/raw-materials/${id}`)
+  delete: (id) => api.delete(`/raw-materials/${id}`),
+  importSimple: (formData) => api.post('/raw-materials/import/simple', formData, {
+    headers: { 'Content-Type': 'multipart/form-data' }
+  })
 }
 
 // Products
